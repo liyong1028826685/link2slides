@@ -1,11 +1,21 @@
 # Article to PowerPoint examples
 
-## Project kickoff presentation
+Both examples are based on the original English article [A 15-minute project kickoff](https://link2slides.app/examples/project-kickoff.html).
 
-A curated five-slide example demonstrates how an original project kickoff article can be organized into a meeting presentation. The slide deck contains native editable text and shapes.
+## Curated public presentation
 
-- [Read the original source article](https://link2slides.app/examples/project-kickoff.html)
-- [Download the editable PowerPoint example](https://link2slides.app/examples/kickoff-pptx/en.pptx)
-- [Try converting an article](https://link2slides.app/article-to-ppt)
+A curated five-slide example demonstrates how the article can be organized into a meeting presentation. Its slide deck contains native editable text and shapes.
 
-The curated example is not represented as a fresh, unedited AI generation. Review AI-generated slides against their sources before reuse.
+- [Preview the five slides](../screenshots/presentation-output-contact-sheet.png)
+- [Download the matching curated PowerPoint example](https://link2slides.app/examples/kickoff-pptx/en.pptx)
+
+The curated example is not a fresh, unedited AI generation.
+
+## Separate AI-generated benchmark
+
+- [Download the actual five-slide AI benchmark (.pptx)](project-kickoff-ai-benchmark.pptx)
+- [View the source HTML file](project-kickoff-source.html)
+
+This benchmark was produced in a separate product test. It is not the deck shown in the curated contact sheet. Actual AI-generated results may vary; review generated slides against their sources before reuse.
+
+[Try converting an article](https://link2slides.app/article-to-ppt)

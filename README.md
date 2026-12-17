@@ -4,6 +4,22 @@ Turn articles, blog posts, and web pages into editable PowerPoint presentations 
 
 **[Try the Article to PPT Converter](https://link2slides.app/article-to-ppt)** · [Official website](https://link2slides.app) · [Product updates](https://link2slides.app/changelog)
 
+## Product preview
+
+### Article to PowerPoint — desktop
+
+![Link2Slides Article to PPT converter, English desktop interface](screenshots/article-input-desktop.png)
+
+### Presentation design example
+
+![Five English slides from the curated project kickoff example](screenshots/presentation-output-contact-sheet.png)
+
+This preview shows the curated public example, not the separate AI-generated benchmark deck.
+
+### Mobile experience
+
+<img src="screenshots/article-input-mobile.png" alt="Link2Slides Article to PowerPoint converter, English mobile interface" width="390">
+
 ## What is Link2Slides?
 
 Link2Slides is an AI-powered presentation tool for students, educators, content creators and professionals. Start with an article URL, review the extracted content, select a design, generate slides, refine the result and export a PowerPoint file.
@@ -11,6 +27,7 @@ Link2Slides is an AI-powered presentation tool for students, educators, content 
 ## Key features
 
 - Article to PowerPoint and blog post to presentation conversion
+- Content extraction from supported web pages
 - AI-assisted content organization
 - Presentation templates and slide previews
 - Editing and editable PowerPoint (.pptx) export
@@ -25,11 +42,16 @@ Link2Slides is an AI-powered presentation tool for students, educators, content 
 
 Generation time, access requirements and export options may vary. Some websites restrict automated access. AI-generated content should be checked for accuracy.
 
-## Screenshots and examples
+## PowerPoint examples
 
-- [Product screenshots](screenshots/README.md)
-- [Example presentations and source article](examples/README.md)
-- [Project kickoff PowerPoint sample](https://link2slides.app/examples/kickoff-pptx/en.pptx) — curated example, not a claim of a fresh AI generation.
+Both examples use an original English article about a 15-minute project kickoff.
+
+- [Read the original source article](https://link2slides.app/examples/project-kickoff.html).
+- [Download the curated editable PowerPoint example](https://link2slides.app/examples/kickoff-pptx/en.pptx) — the example shown in the presentation preview above.
+- [Download the separate AI-generated benchmark (.pptx)](examples/project-kickoff-ai-benchmark.pptx) — an actual test output, not the deck shown in the preview.
+- [View the source HTML file](examples/project-kickoff-source.html) and [example documentation](examples/README.md).
+
+The curated example is not presented as a fresh AI generation. The benchmark is a separate test run; actual results vary.
 
 ## Tutorials
 
@@ -50,3 +72,5 @@ Read the [selected product changelog](CHANGELOG.md) or visit the [official chang
 This is the public product documentation and feedback repository for Link2Slides, not the application source code. Link2Slides is a commercial product. No open-source license is granted for proprietary application code or brand assets through this repository.
 
 Built by [Yong Li](https://github.com/liyong1028826685), an independent developer building useful AI products.
+
+**[Try Link2Slides](https://link2slides.app/article-to-ppt)**
