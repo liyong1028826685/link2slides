@@ -1,3 +1,5 @@
+**English** · [日本語](README.ja.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
+
 # Link2Slides — AI Article to PPT Converter
 
 Turn articles, blog posts, and web pages into editable PowerPoint presentations with AI. Link2Slides helps you move from written content to a structured slide deck without manually copying every paragraph into PowerPoint.
